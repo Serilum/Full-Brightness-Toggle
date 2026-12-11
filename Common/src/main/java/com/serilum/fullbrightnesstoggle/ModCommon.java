@@ -1,8 +1,8 @@
 package com.serilum.fullbrightnesstoggle;
 
 
-import com.natamus.collective.globalcallbacks.MainMenuLoadedCallback;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.globalcallbacks.MainMenuLoadedCallback;
+import com.serilum.collective.services.Services;
 import com.serilum.fullbrightnesstoggle.data.Constants;
 import com.serilum.fullbrightnesstoggle.events.ToggleEvent;
 import com.mojang.blaze3d.platform.InputConstants;

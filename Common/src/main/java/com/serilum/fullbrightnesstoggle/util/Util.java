@@ -1,6 +1,6 @@
 package com.serilum.fullbrightnesstoggle.util;
 
-import com.natamus.collective.functions.DataFunctions;
+import com.serilum.collective.functions.DataFunctions;
 
 import java.io.File;
 import java.io.IOException;

@@ -1,6 +1,6 @@
 package com.serilum.fullbrightnesstoggle;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.fullbrightnesstoggle.data.Constants;
 import com.serilum.fullbrightnesstoggle.events.ToggleEvent;
 import com.serilum.fullbrightnesstoggle.util.Reference;

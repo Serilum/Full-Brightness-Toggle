@@ -15,7 +15,7 @@
   "license": "All Rights Reserved",
   "icon": "icon.png",
 
-  "environment": "*",
+  "environment": "client",
   "entrypoints": { "main": [ "com.serilum.fullbrightnesstoggle.ModFabric" ], "client": [ "com.serilum.fullbrightnesstoggle.ModFabricClient" ] },
   "mixins": [
     "fullbrightnesstoggle.mixins.json"
@@ -24,15 +24,15 @@
   "depends": {
     "fabricloader": ">=0.18.0",
     "fabric-api": "*",
-    "minecraft": ">=26.3",
+    "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=8.48"
+    "collective": ">=8.92"
   },
 
   "custom": {
     "modmenu": {
       "links": {
-        "Donate <3" : "https://serilum.com/donate"
+        "❤ Patreon" : "https://link.serilum.com/patreon"
       }
     }
   },
@@ -44,7 +44,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",

@@ -1,6 +1,6 @@
 package com.serilum.fullbrightnesstoggle.events;
 
-import com.natamus.collective.functions.GameSettingsFunctions;
+import com.serilum.collective.functions.GameSettingsFunctions;
 import com.serilum.fullbrightnesstoggle.util.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;

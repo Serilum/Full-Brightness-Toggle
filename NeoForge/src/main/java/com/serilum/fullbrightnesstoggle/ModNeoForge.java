@@ -1,7 +1,7 @@
 package com.serilum.fullbrightnesstoggle;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.fullbrightnesstoggle.neoforge.events.NeoForgeToggleEvent;
 import com.serilum.fullbrightnesstoggle.util.Reference;
 import net.neoforged.api.distmarker.Dist;
