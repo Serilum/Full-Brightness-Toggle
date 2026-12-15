@@ -2,6 +2,7 @@ package com.serilum.fullbrightnesstoggle;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.fullbrightnesstoggle.forge.config.IntegrateForgeConfig;
 import com.serilum.fullbrightnesstoggle.forge.events.ForgeToggleEvent;
 import com.serilum.fullbrightnesstoggle.util.Reference;
 import net.minecraftforge.api.distmarker.Dist;
@@ -30,6 +31,8 @@ public class ModForge {
 
 		setGlobalConstants();
 		ModCommon.init();
+
+		IntegrateForgeConfig.registerScreen(modLoadingContext);
 
 		RegisterMod.register(Reference.NAME, Reference.MOD_ID, Reference.VERSION, Reference.ACCEPTED_VERSIONS);
 	}

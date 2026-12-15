@@ -1,6 +1,10 @@
 package com.serilum.fullbrightnesstoggle.util;
 
 import com.serilum.collective.functions.DataFunctions;
+import com.serilum.collective.functions.GameSettingsFunctions;
+import com.serilum.fullbrightnesstoggle.config.ConfigHandler;
+import com.serilum.fullbrightnesstoggle.data.Variables;
+import net.minecraft.client.Minecraft;
 
 import java.io.File;
 import java.io.IOException;
@@ -14,6 +18,14 @@ public class Util {
 	private static final File configDir = new File(configDirPath);
 	private static final String stateConfigFilePath = configDirPath + File.separator + "laststate.txt";
 	private static final File stateConfigFile = new File(stateConfigFilePath);
+
+	public static boolean isFullBright() {
+		return GameSettingsFunctions.getGamma(Minecraft.getInstance().options) == Variables.fullBrightGamma;
+	}
+
+	public static boolean shouldHideDarknessEffect() {
+		return ConfigHandler.hideDarknessEffectWhileFullBright && isFullBright();
+	}
 
 	public static void saveLastStateToConfig(boolean fullBright) {
 		if (!configDir.isDirectory() || !stateConfigFile.isFile()) {

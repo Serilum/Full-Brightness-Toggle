@@ -6,6 +6,9 @@
   "mixins": [
   ],
   "client": [
+    "CameraMixin",
+    "LightmapRenderStateExtractorMixin",
+    "MobEffectFogEnvironmentMixin",
     "OptionsMixin"
   ],
   "server": [

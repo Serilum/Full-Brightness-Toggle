@@ -1,0 +1,20 @@
+package com.serilum.fullbrightnesstoggle.neoforge.config;
+
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.fullbrightnesstoggle.util.Reference;
+import net.minecraft.client.gui.screens.Screen;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModLoadingContext;
+import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
+import org.jetbrains.annotations.NotNull;
+
+public class IntegrateNeoForgeConfig {
+	public static void registerScreen(ModLoadingContext modLoadingContext) {
+		modLoadingContext.registerExtensionPoint(IConfigScreenFactory.class, () -> new IConfigScreenFactory() {
+			@Override
+			public @NotNull Screen createScreen(@NotNull ModContainer modContainer, @NotNull Screen screen) {
+				return DuskConfig.DuskConfigScreen.getScreen(screen, Reference.MOD_ID);
+			}
+		});
+	}
+}
