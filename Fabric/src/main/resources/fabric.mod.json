@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fullbrightnesstoggle",
-  "version": "4.9",
+  "version": "5.0",
 
   "name": "Full Brightness Toggle",
   "description": "[Client] Press G to instantly toggle the brightness/gamma in-game to full.",
@@ -15,8 +15,8 @@
   "license": "All Rights Reserved",
   "icon": "icon.png",
 
-  "environment": "*",
-  "entrypoints": { "main": [ "com.serilum.fullbrightnesstoggle.ModFabric" ], "client": [ "com.serilum.fullbrightnesstoggle.ModFabricClient" ] },
+  "environment": "client",
+  "entrypoints": { "main": [ "com.serilum.fullbrightnesstoggle.ModFabric" ], "client": [ "com.serilum.fullbrightnesstoggle.ModFabricClient" ], "modmenu": [ "com.serilum.fullbrightnesstoggle.fabric.config.IntegrateModMenu" ] },
   "mixins": [
     "fullbrightnesstoggle.mixins.json"
   ],
@@ -26,13 +26,13 @@
     "fabric-api": "*",
     "minecraft": ">=26.3",
     "java": ">=25",
-    "collective": ">=8.48"
+    "collective": ">=8.99"
   },
 
   "custom": {
     "modmenu": {
       "links": {
-        "Donate <3" : "https://serilum.com/donate"
+        "❤ Patreon" : "https://link.serilum.com/patreon"
       }
     }
   },
@@ -44,7 +44,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
