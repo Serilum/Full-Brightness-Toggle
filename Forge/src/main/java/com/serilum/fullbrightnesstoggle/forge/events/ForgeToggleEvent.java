@@ -1,23 +1,16 @@
 package com.serilum.fullbrightnesstoggle.forge.events;
 
-import com.serilum.fullbrightnesstoggle.data.Constants;
 import com.serilum.fullbrightnesstoggle.events.ToggleEvent;
-import net.minecraftforge.client.event.InputEvent;
+import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
 public class ForgeToggleEvent {
 	@SubscribeEvent
-	public static void onKey(InputEvent.Key e) {
-		if (e.getAction() != 1) {
+	public static void onClientTick(TickEvent.ClientTickEvent e) {
+		if (!e.phase.equals(TickEvent.Phase.END)) {
 			return;
 		}
 
-		if (Constants.hotkey == null) {
-			return;
-		}
-
-		if (e.getKey() == Constants.hotkey.getKey().getValue()) {
-			ToggleEvent.onHotkeyPress();
-		}
+		ToggleEvent.onClientTick();
 	}
 }
