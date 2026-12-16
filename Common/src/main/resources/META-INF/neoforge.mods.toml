@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="fullbrightnesstoggle"
-version="5.0"
+version="5.1"
 displayName="Full Brightness Toggle"
 displayURL="https://serilum.com/mod/full-brightness-toggle"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.fullbrightnesstoggle]]
     modId="collective"
     type="required"
-    versionRange="[8.99,)"
+    versionRange="[9.1,)"
     ordering="NONE"
     side="BOTH"
 
